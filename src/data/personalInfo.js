@@ -27,7 +27,8 @@ const personalInfo = {
 
   email: "vkchopra360@email.com",
 
-  resume: "",
+  resume:
+    "https://drive.google.com/uc?export=download&id=1R4p_6HhiPIgNn6EMnzhleQhLkfz_fU7j",
 
   socialLinks: {
     github: "https://github.com/vishchopra227",

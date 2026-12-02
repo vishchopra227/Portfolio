@@ -77,7 +77,9 @@ function Hero() {
             </button>
 
             <a
-              href="/cv.pdf"
+              href={personalInfo.resume}
+              target="_blank"
+              rel="noreferrer"
               download
 
               className="secondary-button"
