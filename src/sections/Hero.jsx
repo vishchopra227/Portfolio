@@ -77,9 +77,9 @@ function Hero() {
             </button>
 
             <a
-              href="https://drive.google.com/uc?export=download&id=18lSxbgE5yomVFHfW20dBNiI8WLNvG0mR"
-              target="_blank"
-              rel="noreferrer"
+              href="/cv.pdf"
+              download
+
               className="secondary-button"
             >
               <Download size={16} />
